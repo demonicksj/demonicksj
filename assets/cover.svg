@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" role="img" aria-label="Blank Notebook. Write down">
+<rect x="46" width="1234" height="320" rx="10" fill="#14305f"/>
+<rect x="26" y="22" width="44" height="7" rx="3.5" fill="#1b1b1b"/><rect x="26" y="46" width="44" height="7" rx="3.5" fill="#1b1b1b"/><rect x="26" y="70" width="44" height="7" rx="3.5" fill="#1b1b1b"/><rect x="26" y="94" width="44" height="7" rx="3.5" fill="#1b1b1b"/><rect x="26" y="118" width="44" height="7" rx="3.5" fill="#1b1b1b"/><rect x="26" y="142" width="44" height="7" rx="3.5" fill="#1b1b1b"/><rect x="26" y="166" width="44" height="7" rx="3.5" fill="#1b1b1b"/><rect x="26" y="190" width="44" height="7" rx="3.5" fill="#1b1b1b"/><rect x="26" y="214" width="44" height="7" rx="3.5" fill="#1b1b1b"/><rect x="26" y="238" width="44" height="7" rx="3.5" fill="#1b1b1b"/><rect x="26" y="262" width="44" height="7" rx="3.5" fill="#1b1b1b"/><rect x="26" y="286" width="44" height="7" rx="3.5" fill="#1b1b1b"/>
+<g fill="#f3ead2" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">
+<text x="663" y="140" font-size="72" font-weight="700" letter-spacing="4">BLANK NOTEBOOK</text>
+<ellipse cx="663" cy="188" rx="96" ry="22" fill="none" stroke="#f3ead2" stroke-width="2.5"/>
+<text x="663" y="195" font-size="20" font-weight="700">WRITE DOWN</text>
+<g font-family="Arial, sans-serif" font-size="17" font-weight="700">
+<text x="230" y="290">CHERISH YESTERDAY</text><text x="663" y="290">DREAM TOMORROW</text><text x="1100" y="290">LIVE FOR TODAY</text></g></g>
+</svg>

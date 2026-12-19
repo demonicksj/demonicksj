@@ -17,5 +17,5 @@ I fill it one page at a time.
 | 쪽 | 제목 | 언제 |
 |---:|---|---|
 | p.1 | [CCAR-F 합격 후기와 학습 도구](https://github.com/demonicksj/ccar-f-study-guide) | 2026-12 |
-| p.2 | ____________________ | |
+| p.2 | [오픈모델 스타터 키트: 규칙, 스킬, 검사, 평가 도구](https://github.com/demonicksj/open-model-kit) | 2026-12 |
 | p.3 | ____________________ | |

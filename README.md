@@ -18,6 +18,7 @@ I fill it one page at a time.
 |---:|---|---|
 | p.1 | [CCAR-F 합격 후기와 학습 도구](https://github.com/demonicksj/ccar-f-study-guide) | 2026-12 |
 | p.2 | [오픈모델 스타터 키트: 규칙, 스킬, 검사, 평가 도구](https://github.com/demonicksj/open-model-kit) | 2026-12 |
-| p.3 | ____________________ | |
+| p.3 | [ServiceNow 딜리버리 키트: 프로젝트 위키, 산출물 초안, 검증과 리뷰](https://github.com/demonicksj/ServiceNow-Delivery-Kit) (비공개) | 2026-12 |
+| p.4 | ____________________ | |
 
 <p align="right"><sub><a href="https://www.linkedin.com/in/sangjin-kim-062ba9b5/">LinkedIn</a></sub></p>

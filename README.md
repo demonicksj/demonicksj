@@ -22,4 +22,4 @@ I fill it one page at a time.
 | p.4 | ____________________ | |
 | p.5 | ____________________ | |
 
-<p align="right"><sub><a href="https://www.linkedin.com/in/sangjin-kim-062ba9b5/">LinkedIn</a></sub></p>
+<p align="right"><sub><a href="https://logankimsaj.tistory.com/">Blog</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/sangjin-kim-062ba9b5/">LinkedIn</a></sub></p>
